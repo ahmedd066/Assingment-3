@@ -1,0 +1,10 @@
+*.o
+*.out
+*.exe
+*.dat
+*.bin
+*.txt.gz
+data/
+serial
+parallel
+a.out
