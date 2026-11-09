@@ -1,0 +1,44 @@
+=== threads=1 ===
+threads=1
+n=916428 m=5105039
+iterations=89 diff=9.848e-09
+sum_of_ranks=1.0000000000
+time=2.2571 s
+top1: node 597621 rank 9.14581224e-04
+top2: node 41909 rank 9.12013196e-04
+top3: node 163075 rank 8.95055910e-04
+top4: node 537039 rank 8.89934492e-04
+top5: node 384666 rank 7.79103192e-04
+=== threads=2 ===
+threads=2
+n=916428 m=5105039
+iterations=89 diff=9.848e-09
+sum_of_ranks=1.0000000000
+time=1.0852 s
+top1: node 597621 rank 9.14581224e-04
+top2: node 41909 rank 9.12013196e-04
+top3: node 163075 rank 8.95055910e-04
+top4: node 537039 rank 8.89934492e-04
+top5: node 384666 rank 7.79103192e-04
+=== threads=4 ===
+threads=4
+n=916428 m=5105039
+iterations=89 diff=9.848e-09
+sum_of_ranks=1.0000000000
+time=1.0377 s
+top1: node 597621 rank 9.14581224e-04
+top2: node 41909 rank 9.12013196e-04
+top3: node 163075 rank 8.95055910e-04
+top4: node 537039 rank 8.89934492e-04
+top5: node 384666 rank 7.79103192e-04
+=== threads=8 ===
+threads=8
+n=916428 m=5105039
+iterations=89 diff=9.848e-09
+sum_of_ranks=1.0000000000
+time=0.7381 s
+top1: node 597621 rank 9.14581224e-04
+top2: node 41909 rank 9.12013196e-04
+top3: node 163075 rank 8.95055910e-04
+top4: node 537039 rank 8.89934492e-04
+top5: node 384666 rank 7.79103192e-04

@@ -1,0 +1,9 @@
+n=916428 m=5105039
+iterations=89 diff=9.848e-09
+sum_of_ranks=1.0000000000
+time=2.1145 s
+top1: node 597621 rank 9.14581224e-04
+top2: node 41909 rank 9.12013196e-04
+top3: node 163075 rank 8.95055910e-04
+top4: node 537039 rank 8.89934492e-04
+top5: node 384666 rank 7.79103192e-04
