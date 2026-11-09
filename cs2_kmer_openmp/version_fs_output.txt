@@ -1,0 +1,56 @@
+=== k=1 stride=4 threads=1 ===
+threads=1
+stride=4
+L=100000000 k=1
+total=100000000 expected=100000000
+checksum=249996105
+gen_time=0.2533 s  count_time=0.0880 s
+=== k=1 stride=4 threads=2 ===
+threads=2
+stride=4
+L=100000000 k=1
+total=100000000 expected=100000000
+checksum=249996105
+gen_time=0.2453 s  count_time=0.1066 s
+=== k=1 stride=4 threads=4 ===
+threads=4
+stride=4
+L=100000000 k=1
+total=100000000 expected=100000000
+checksum=249996105
+gen_time=0.2800 s  count_time=0.1543 s
+=== k=1 stride=4 threads=8 ===
+threads=8
+stride=4
+L=100000000 k=1
+total=100000000 expected=100000000
+checksum=249996105
+gen_time=0.2555 s  count_time=0.1203 s
+=== k=1 stride=16 threads=1 ===
+threads=1
+stride=16
+L=100000000 k=1
+total=100000000 expected=100000000
+checksum=249996105
+gen_time=0.2633 s  count_time=0.0918 s
+=== k=1 stride=16 threads=2 ===
+threads=2
+stride=16
+L=100000000 k=1
+total=100000000 expected=100000000
+checksum=249996105
+gen_time=0.2472 s  count_time=0.0566 s
+=== k=1 stride=16 threads=4 ===
+threads=4
+stride=16
+L=100000000 k=1
+total=100000000 expected=100000000
+checksum=249996105
+gen_time=0.2471 s  count_time=0.0449 s
+=== k=1 stride=16 threads=8 ===
+threads=8
+stride=16
+L=100000000 k=1
+total=100000000 expected=100000000
+checksum=249996105
+gen_time=0.2512 s  count_time=0.0322 s
