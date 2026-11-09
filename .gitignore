@@ -17,3 +17,10 @@ pull_timed
 pull_sched
 pull_sched
 cs4_pagerank_openmp/pull_sched
+cs4_pagerank_openmp/push
+cs4_pagerank_openmp/pull
+cs4_pagerank_openmp/serial
+cs4_pagerank_openmp/degree_dist.png
+cs4_pagerank_openmp/cs4_speedup.png
+cs4_pagerank_openmp/results_cs4.csv
+cs4_pagerank_openmp/summary_cs4.csv
