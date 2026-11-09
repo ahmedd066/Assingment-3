@@ -1,0 +1,24 @@
+=== threads=4 ===
+threads=4
+iterations=89 diff=9.848e-09
+sum_of_ranks=1.0000000000
+time=1.0578 s
+thread 0 pull time = 0.6522 s
+thread 1 pull time = 0.7206 s
+thread 2 pull time = 0.7041 s
+thread 3 pull time = 0.7729 s
+R = max/mean = 1.085
+=== threads=8 ===
+threads=8
+iterations=89 diff=9.848e-09
+sum_of_ranks=1.0000000000
+time=0.7408 s
+thread 0 pull time = 0.4866 s
+thread 1 pull time = 0.5090 s
+thread 2 pull time = 0.4828 s
+thread 3 pull time = 0.5167 s
+thread 4 pull time = 0.5127 s
+thread 5 pull time = 0.5138 s
+thread 6 pull time = 0.5176 s
+thread 7 pull time = 0.5830 s
+R = max/mean = 1.131
