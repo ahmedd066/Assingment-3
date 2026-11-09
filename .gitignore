@@ -24,3 +24,9 @@ cs4_pagerank_openmp/degree_dist.png
 cs4_pagerank_openmp/cs4_speedup.png
 cs4_pagerank_openmp/results_cs4.csv
 cs4_pagerank_openmp/summary_cs4.csv
+cs5_samplesort_mpi/cs5_samplesort
+cs5_samplesort_mpi/pingpong
+cs5_samplesort_mpi/results_cs5.csv
+cs5_samplesort_mpi/summary_cs5.csv
+cs5_samplesort_mpi/*.png
+cs5_samplesort_mpi/serial
