@@ -16,3 +16,4 @@ pull
 pull_timed
 pull_sched
 pull_sched
+cs4_pagerank_openmp/pull_sched
