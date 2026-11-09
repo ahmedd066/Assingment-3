@@ -19,7 +19,7 @@ run_bench() {
         elif [ "$ver" == "push" ]; then
             out=$(OMP_NUM_THREADS=$th ./push "$DATA")
         fi
-        t=$(echo "$out" | grep -i "time:" | head -n 1 | sed -E 's/.*time: ([0-9.]+) s.*/\1/')
+        t=$(echo "$out" | grep -i "time" | head -n 1 | sed -E 's/.*time[:=][ ]*([0-9.]+) s.*/\1/')
         if [ -z "$t" ]; then
             echo "Error running $ver thread $th run $r"
             echo "$out"
