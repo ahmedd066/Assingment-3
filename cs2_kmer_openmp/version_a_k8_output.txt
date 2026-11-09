@@ -1,0 +1,10 @@
+threads=8
+L=100000000 k=8
+total=99984791 expected=99999993
+checksum=3276266125809
+gen_time=0.2740 s  count_time=0.2245 s
+threads=1
+L=100000000 k=8
+total=99999993 expected=99999993
+checksum=3276764650246
+gen_time=0.2672 s  count_time=0.4231 s
