@@ -1,0 +1,3 @@
+M=100000000 S0=100.0 K=100.0 r=0.050 sig=0.200 T=1.0 seed=42
+MC_price=10.450542  stderr=0.001472  BS_price=10.450584  err=0.000042
+time=3.5969s  throughput=27.80 Mpaths/s

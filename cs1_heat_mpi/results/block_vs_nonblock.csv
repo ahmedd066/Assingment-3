@@ -1,0 +1,9 @@
+p,variant,time_s
+1,blocking,32.8488
+1,nonblocking,29.8121
+2,blocking,28.3992
+2,nonblocking,24.4353
+4,blocking,19.3630
+4,nonblocking,16.9187
+8,blocking,15.3286
+8,nonblocking,15.2451

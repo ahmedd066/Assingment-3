@@ -1,0 +1,1 @@
+serial=10.450542  parallel=10.450667  diff=1.25e-04  tol=0.05(statistical)  PASS

@@ -1,0 +1,10 @@
+
+=== AMDAHL SERIAL FRACTION ESTIMATE ===
+From S(p) = 1 / (f + (1-f)/p)  =>  f = (1/S - 1/p) / (1 - 1/p)
+ Threads |  Speedup |   f estimate
+--------------------------------------
+       2 |    1.670 |     0.197533
+       4 |    2.656 |     0.168637
+       8 |    4.087 |     0.136782
+
+(near-zero f = near-perfect scaling, expected for embarrassingly parallel MC)

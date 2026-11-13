@@ -1,0 +1,5 @@
+mode,threads,time_s
+independent,1,0.3932
+independent,4,0.1459
+shared_critical,1,0.0444
+shared_critical,4,0.1337

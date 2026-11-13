@@ -1,0 +1,11 @@
+step 50 maxDelta=7.138650e-01
+step 100 maxDelta=3.553976e-01
+step 150 maxDelta=2.392624e-01
+step 200 maxDelta=1.796717e-01
+step 250 maxDelta=1.437616e-01
+step 300 maxDelta=1.196960e-01
+step 350 maxDelta=1.024873e-01
+step 400 maxDelta=8.987261e-02
+step 450 maxDelta=7.994948e-02
+step 500 maxDelta=7.182369e-02
+N=1024 T=500 time=1.1401s
