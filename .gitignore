@@ -30,3 +30,4 @@ cs5_samplesort_mpi/results_cs5.csv
 cs5_samplesort_mpi/summary_cs5.csv
 cs5_samplesort_mpi/*.png
 cs5_samplesort_mpi/serial
+cs1_heat_mpi/verify
